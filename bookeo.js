@@ -273,6 +273,7 @@ function buildIcons(){
             console.log(value.name);
             console.log(value.name.indexOf("BTW"));
             console.log(value.value);
+            console.log($(".box_icons .fa-receipt", bookingslot).length);
             if((value.name.indexOf("BTW") > -1 && (value.value == "true" || value.value == true)) && $(".box_icons .fa-receipt", bookingslot).length == 0){
               console.log("here");
               $(".box_icons", bookingslot).prepend('<i class="fa fa-receipt"></i>');
