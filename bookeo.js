@@ -1,6 +1,6 @@
 if(window.location.href.includes("book_viewSchedules")){
   
-$('head').append('<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">');
+$('head').append('<script src="https://kit.fontawesome.com/dc63af9532.js" crossorigin="anonymous"></script>');
 
 var saveddata = [];
 var savedcustomers = [];
@@ -266,17 +266,11 @@ function buildIcons(){
           let ervaring = "";
           item.options.forEach(function(value, key) {
             if((value.value.indexOf("Verjaardag") > -1 || (value.name.indexOf("verjaardag") > -1 && value.value != "")) && $(".box_icons .fa-birthday-cake", bookingslot).length == 0){
-              console.log("verjaardag");
               $(".box_icons", bookingslot).prepend('<i class="fa fa-birthday-cake"></i>');
             }
 
-            console.log(value.name);
-            console.log(value.name.indexOf("BTW"));
-            console.log(value.value);
-            console.log($(".box_icons .fa-receipt", bookingslot).length);
             if((value.name.indexOf("BTW") > -1 && (value.value == "true" || value.value == true)) && $(".box_icons .fa-receipt", bookingslot).length == 0){
-              console.log("here");
-              $(".box_icons", bookingslot).prepend('<i class="fa fa-receipt"></i>');
+              $(".box_icons", bookingslot).prepend('<i class="fa-solid fa-receipt"></i>');
             }
 
             // Kids
