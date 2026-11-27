@@ -1,6 +1,6 @@
 if(window.location.href.includes("book_viewSchedules")){
   
-$('head').append('<script src="https://kit.fontawesome.com/dc63af9532.js" crossorigin="anonymous"></script>');
+$('head').append('<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">');
 
 var saveddata = [];
 var savedcustomers = [];
@@ -270,7 +270,7 @@ function buildIcons(){
             }
 
             if((value.name.indexOf("BTW") > -1 && (value.value == "true" || value.value == true)) && $(".box_icons .fa-receipt", bookingslot).length == 0){
-              $(".box_icons", bookingslot).prepend('<i class="fa-solid fa-receipt"></i>');
+              $(".box_icons", bookingslot).prepend('<i class="fa fa-file-text-o" title="BTW factuur"></i>');
             }
 
             // Kids
