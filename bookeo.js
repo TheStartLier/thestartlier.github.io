@@ -270,7 +270,7 @@ function buildIcons(){
             }
 
             if((value.name.indexOf("BTW") > -1 && (value.value == "true" || value.value == true)) && $(".box_icons .fa-receipt", bookingslot).length == 0){
-              $(".box_icons", bookingslot).prepend('<i class="fa fa-file-text-o" title="BTW factuur"></i>');
+              $(".box_icons", bookingslot).prepend('<i class="fa fa-file-text-o" alt="BTW factuur" title="BTW factuur"></i>');
             }
 
             // Kids
