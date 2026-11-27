@@ -268,8 +268,12 @@ function buildIcons(){
             if((value.value.indexOf("Verjaardag") > -1 || (value.name.indexOf("verjaardag") > -1 && value.value != "")) && $(".box_icons .fa-birthday-cake", bookingslot).length == 0){
               $(".box_icons", bookingslot).prepend('<i class="fa fa-birthday-cake"></i>');
             }
-            
+
+            console.log(value.name);
+            console.log(value.name.indexOf("BTW"));
+            console.log(value.value);
             if((value.name.indexOf("BTW") > -1 && (value.value == "true" || value.value == true)) && $(".box_icons .fa-receipt", bookingslot).length == 0){
+              console.log("here");
               $(".box_icons", bookingslot).prepend('<i class="fa fa-receipt"></i>');
             }
 
